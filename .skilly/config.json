@@ -1,5 +1,4 @@
 {
-  "tier": "product",
   "bundles": [
     "workflow",
     "tech-tanstack",
@@ -16,5 +15,10 @@
   },
   "skills": [
     "neon-postgres-branches"
+  ],
+  "autoMerge": [
+    "timschoch",
+    "admin-laicadev",
+    "Habits-Family"
   ]
 }
